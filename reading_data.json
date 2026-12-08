@@ -3,7 +3,7 @@
     "title": "The Rebel League",
     "author": "Ed Willes",
     "isbn": "9781299166288",
-    "current_page": 79,
+    "current_page": 108,
     "total_pages": 261
   },
   "streak": {
@@ -37,25 +37,14 @@
       "2026-09-17",
       "2026-09-21",
       "2026-09-24",
-      "2026-09-30"
+      "2026-09-30",
+      "2026-12-08"
     ],
     "current_streak": 1,
-    "days_in_month": 30,
+    "days_in_month": 31,
     "first_weekday": 2,
     "current_month_days_read": [
-      1,
-      2,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      21,
-      24,
-      30
+      8
     ]
   },
   "goal": {
@@ -85,5 +74,5 @@
     "books_read_this_year": 4,
     "yearly_goal": 5
   },
-  "last_updated": "2026-09-30T03:42:31.330071+00:00"
+  "last_updated": "2026-12-08T18:52:47.013623+00:00"
 }
