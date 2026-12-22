@@ -3,7 +3,8 @@ CURRENT BOOK — Private Plugin, Polling strategy.
 Polling URL: https://raw.githubusercontent.com/thomasmihaljevic27/reading-trmnl-data/main/reading_data.json
 Only reads the `book` key from that JSON; ignores `streak` and `goal`.
 Cover art is built from the ISBN via Open Library's free cover API --
-no need to store or upload an image anywhere.
+no need to store or upload an image anywhere. An optional book.cover_url
+takes priority when present (for books Open Library has no cover for).
 v3: removed the inline "Currently Reading" label above the cover -- it
 duplicated the standard title_bar at the bottom, which already says the
 same thing.
@@ -19,7 +20,7 @@ same thing.
 </style>
 <div class="cb-root layout layout--col layout--center-x" style="height:100%; padding:10px; box-sizing:border-box;">
   <img
-    src="https://covers.openlibrary.org/b/isbn/{{ book.isbn }}-L.jpg"
+    src="{% if book.cover_url != blank %}{{ book.cover_url }}{% else %}https://covers.openlibrary.org/b/isbn/{{ book.isbn }}-L.jpg{% endif %}"
     alt="{{ book.title }} cover"
     style="max-height:55%; border:1px solid #000; margin:8px 0;"
     >

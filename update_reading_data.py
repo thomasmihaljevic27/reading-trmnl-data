@@ -131,11 +131,11 @@ def _finish_book(data, title, author=""):
     existing_titles = {b["title"] for b in data["goal"]["finished_books"]}
     if title not in existing_titles:
         isbn = lookup_isbn(title, author)
-        data["goal"]["finished_books"].append({
-            "title": title,
-            "author": author,
-            "isbn": isbn,
-        })
+        entry = {"title": title, "author": author, "isbn": isbn}
+        # Keep a manually set cover when the current book moves to the goal list.
+        if data["book"].get("title") == title and data["book"].get("cover_url"):
+            entry["cover_url"] = data["book"]["cover_url"]
+        data["goal"]["finished_books"].append(entry)
     data["goal"]["books_read_this_year"] = len(data["goal"]["finished_books"])
 
 
