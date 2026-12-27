@@ -4,7 +4,7 @@
     "author": "Ed Willes",
     "isbn": "9781299166288",
     "cover_url": "https://m.media-amazon.com/images/I/81w4aNXRBrL._AC_UF1000,1000_QL80_.jpg",
-    "current_page": 158,
+    "current_page": 173,
     "total_pages": 261
   },
   "streak": {
@@ -42,7 +42,8 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-27"
     ],
     "current_streak": 1,
     "days_in_month": 31,
@@ -51,7 +52,8 @@
       8,
       9,
       10,
-      22
+      22,
+      27
     ]
   },
   "goal": {
@@ -81,5 +83,5 @@
     "books_read_this_year": 4,
     "yearly_goal": 5
   },
-  "last_updated": "2026-12-22T18:39:02.583500+00:00"
+  "last_updated": "2026-12-27T04:45:25.076496+00:00"
 }
