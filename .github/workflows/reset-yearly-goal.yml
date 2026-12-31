@@ -1,0 +1,33 @@
+# Resets the reading goal at the start of 2027. See reset_yearly_goal.py.
+name: Reset yearly reading goal
+
+on:
+  schedule:
+    # Cron times are UTC. Toronto midnight on Jan 1 is 05:00 UTC.
+    # GitHub can start scheduled runs late or drop one under load, so there are
+    # several tries. The script only resets once.
+    - cron: "1,11,21,31,46 5 1 1 *"
+    - cron: "17 6,9,13 1 1 *"
+  # "Run workflow" button, in case the scheduled runs never fire.
+  # Harmless at any other time: the script checks the date and year.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reset the goal
+        run: python reset_yearly_goal.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "reading-bot"
+          git config user.email "actions@github.com"
+          git add reading_data.json
+          git diff --quiet --cached || git commit -m "Reset reading goal for 2027"
+          git push
