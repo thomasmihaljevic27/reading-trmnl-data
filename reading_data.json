@@ -63,37 +63,10 @@
     ]
   },
   "goal": {
-    "finished_books": [
-      {
-        "title": "Moby-Dick",
-        "author": "Herman Melville",
-        "isbn": "9780679783275",
-        "cover_url": "https://raw.githubusercontent.com/thomasmihaljevic27/reading-trmnl-data/main/moby_dick_cover.jpg"
-      },
-      {
-        "title": "Dune Messiah",
-        "author": "Frank Herbert",
-        "isbn": "9780593098233"
-      },
-      {
-        "title": "Children of Dune",
-        "author": "Frank Herbert",
-        "isbn": "9780593098240"
-      },
-      {
-        "title": "Dungeon Crawler Carl",
-        "author": "Matt Dinniman",
-        "isbn": "9780593820247"
-      },
-      {
-        "title": "The Rebel League",
-        "author": "Ed Willes",
-        "isbn": "9781299166288",
-        "cover_url": "https://m.media-amazon.com/images/I/81w4aNXRBrL._AC_UF1000,1000_QL80_.jpg"
-      }
-    ],
-    "books_read_this_year": 5,
-    "yearly_goal": 5
+    "finished_books": [],
+    "books_read_this_year": 0,
+    "yearly_goal": 5,
+    "year": 2027
   },
-  "last_updated": "2026-12-31T18:59:09.194245+00:00"
+  "last_updated": "2027-01-01T13:19:24.501114+00:00"
 }
