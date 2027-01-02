@@ -1,11 +1,10 @@
 {
   "book": {
-    "title": "The Rebel League",
-    "author": "Ed Willes",
-    "isbn": "9781299166288",
-    "cover_url": "https://m.media-amazon.com/images/I/81w4aNXRBrL._AC_UF1000,1000_QL80_.jpg",
-    "current_page": 261,
-    "total_pages": 261
+    "title": "Ezra Klein, Derek Thompson",
+    "author": "9%",
+    "isbn": "",
+    "current_page": 20,
+    "total_pages": 222
   },
   "streak": {
     "days_read": [
@@ -46,20 +45,14 @@
       "2026-12-27",
       "2026-12-29",
       "2026-12-30",
-      "2026-12-31"
+      "2026-12-31",
+      "2027-01-02"
     ],
-    "current_streak": 3,
+    "current_streak": 1,
     "days_in_month": 31,
-    "first_weekday": 2,
+    "first_weekday": 5,
     "current_month_days_read": [
-      8,
-      9,
-      10,
-      22,
-      27,
-      29,
-      30,
-      31
+      2
     ]
   },
   "goal": {
@@ -68,5 +61,5 @@
     "yearly_goal": 5,
     "year": 2027
   },
-  "last_updated": "2027-01-01T13:19:24.501114+00:00"
+  "last_updated": "2027-01-02T04:14:46.082960+00:00"
 }
